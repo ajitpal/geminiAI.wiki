@@ -32,6 +32,7 @@ Once you have chosen your access method, you can follow these steps to set up th
 4. Obtain API credentials:
 
      > Generate API credentials for authentication when making requests to the Gemini API.
+     > Get the API key from here: https://ai.google.dev/tutorials/setup
 
 ## The Gemini API offers a wide range of Python functions for various tasks, including:
 
